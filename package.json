@@ -11,6 +11,7 @@
     "github",
     "probot-app"
   ],
+  
   "scripts": {
     "start": "node src/index.js",
     "analytics-cron-job": "node src/analytics-cron-job.js",
